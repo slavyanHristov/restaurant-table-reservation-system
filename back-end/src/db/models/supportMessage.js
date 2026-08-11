@@ -20,6 +20,7 @@ module.exports = (sequelize, DataTypes) => {
       sequelize,
       modelName: "supportMessage",
       tableName: "support_messages",
+      timestamps: { createdAt: true, updatedAt: false },
       indexes: [
         { fields: ["conversationId"] },
         { fields: ["createdAt"] },
